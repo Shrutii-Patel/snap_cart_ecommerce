@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "707342263555",
+    "project_id": "snap-cart-11466",
+    "storage_bucket": "snap-cart-11466.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707342263555:android:0970b4690a793ab2fcf536",
+        "android_client_info": {
+          "package_name": "com.example.snap_cart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "707342263555-0drjbd3d8h0bpv3h326lov7vehvteku0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.snap_cart",
+            "certificate_hash": "e90b57feb24edf4caa7aeb9d15e8a1b9ee089f6e"
+          }
+        },
+        {
+          "client_id": "707342263555-j2hsa4llva597v4lrbh35oj7h7uaegjc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBpEkTajCzPCsXu0GX0IalsD-opfiUTyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "707342263555-j2hsa4llva597v4lrbh35oj7h7uaegjc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "707342263555-0tmb4i7iuagd37i15kjd5svsrjllr95q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.snapCart"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

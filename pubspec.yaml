@@ -1,0 +1,98 @@
+name: snap_cart
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.2
+
+
+#-------------------packages-------------------#
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+#---utility packages---#
+  http: ^1.3.0
+  intl: ^0.20.2
+  logger: ^2.5.0
+  lottie: ^3.3.1
+  shimmer: ^3.0.0
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+  connectivity_plus: ^6.1.3
+  smooth_page_indicator: ^1.2.0
+  flutter_native_splash: ^2.4.4
+
+
+  #--icons--#
+  cupertino_icons: ^1.0.8
+  iconsax: ^0.0.8
+
+  #state management#
+  get: ^4.6.6
+  get_storage: ^2.1.1
+
+  #product specific#
+  readmore: ^3.0.0
+  carousel_slider: ^5.0.0
+  flutter_rating_bar: ^4.0.1
+
+  # firebase
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.5
+  google_sign_in: ^6.3.0
+  cached_network_image: ^3.4.1
+  firebase_storage: ^12.4.5
+
+  #-------------------packages end-------------------#
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+#------------local assets----------#
+  assets:
+    - assets/logo/
+    - assets/icons/
+    - assets/images/animations/
+    - assets/images/onBoarding_images/
+    - assets/icons/categories/
+    - assets/images/banners/
+    - assets/images/products/
+    - assets/images/user/
+    - assets/icons/brands/
+    - assets/icons/payment_methods/
+    - assets/images/animations/loading_animation.json
+    - assets/images/animations/payment_success.json
+
+#------------local fonts--------#
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset : assets/fonts/Poppins/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins/Poppins-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Poppins/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Poppins/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins/Poppins-Bold.ttf
+          weight: 800

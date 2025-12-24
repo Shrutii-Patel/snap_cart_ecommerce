@@ -1,0 +1,2 @@
+/Users/shru/Flutterdev/projects/snap_cart/android/app/.cxx/Debug/4dn1s4n3/x86/CMakeFiles/edit_cache.dir
+/Users/shru/Flutterdev/projects/snap_cart/android/app/.cxx/Debug/4dn1s4n3/x86/CMakeFiles/rebuild_cache.dir

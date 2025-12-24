@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/shru/Flutterdev/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/shru/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/shru/Flutterdev/projects/snap_cart/android/app/.cxx/Debug/4dn1s4n3/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/shru/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/shru/Flutterdev/projects/snap_cart/android/app/.cxx/Debug/4dn1s4n3/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}
